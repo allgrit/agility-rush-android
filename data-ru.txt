@@ -1,16 +1,16 @@
-Agility Rush для Android
-Данные и сохранения
+Agility Rush for Android
+Privacy and local saves
 
-Игра работает без интернета и не требует регистрации. Она не отправляет данные игрока на серверы и не передаёт их третьим лицам. В приложении нет рекламы и сторонних сервисов аналитики.
+Agility Rush runs offline. The app has no account system, advertising or third-party analytics. It does not send player data to a server or share it with third parties.
 
-Что хранится на устройстве
+What the app stores on your device
 
-Игра автоматически сохраняет в памяти приложения рекорды, опыт, жетоны, результаты тренировок и забегов, открытых собак и выбранные платки. Там же хранятся настройки звука, расположение подсказок, выбранная собака и место старта.
+The game saves records, experience, tokens, training and run results, unlocked dogs and bandanas. It also remembers your language, sound and hint settings, selected dog and starting location.
 
-Трасса «Заезда дня» зависит от даты на устройстве. Игра сохраняет дату, время прохождения, штраф, выбранную собаку и её движения в лучшей попытке. По этим данным в следующем заезде появляется силуэт соперника. Когда вы улучшаете результат или впервые финишируете в другой день, новая запись заменяет предыдущую.
+The Daily Run uses the date on your device to pick a course. The game saves the date, time taken, faults, dog and movements from your best attempt to show a ghost on the next run. A new best result or the first finish on a new day replaces the previous recording.
 
-Короткие повторы отдельных снарядов доступны до начала следующего забега или упражнения. Они не входят в постоянное сохранение.
+Short replays of individual obstacles stay in memory until the next run or exercise. They are not part of the permanent save.
 
-Как удалить данные
+How to remove your data
 
-В настройках Android откройте сведения о приложении Agility Rush и выберите очистку данных в разделе хранилища. Это удалит весь прогресс и настройки. При удалении игры сохранения тоже стираются. Облачной копии и синхронизации между устройствами нет.
+Open the app settings for Agility Rush on Android and clear the app's storage. This deletes all progress and preferences. Uninstalling the app also removes its saves. There is no cloud backup or cross-device sync.

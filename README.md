@@ -1,40 +1,43 @@
 <p align="center">
-  <img src="images/icon.png" width="108" alt="Хлоя в красном платке">
+  <img src="images/icon.png" width="108" alt="Chloe in her red bandana">
 </p>
 
-<h1 align="center">Agility Rush · Кубок ветра</h1>
-
-<p align="center"><strong>Бесконечный 3D-раннер про аджилити для Android</strong><br>
-Пять собак · Семь снарядов · Четыре места старта</p>
-
-<p align="center"><a href="https://github.com/allgrit/agility-rush-android/releases/latest/download/Agility-Rush.apk"><strong>Скачать Agility Rush для Android (APK)</strong></a> · <a href="https://github.com/allgrit/agility-rush-android/releases/latest">О выпуске</a></p>
+<h1 align="center">Agility Rush · Wind Cup</h1>
+<p align="center"><strong>A 3D endless runner about dog agility</strong><br>
+Five dogs · Seven obstacles · Four starting locations</p>
+<p align="center"><a href="https://github.com/allgrit/agility-rush-android/releases/latest/download/Agility-Rush.apk"><strong>Download Agility Rush for Android (APK)</strong></a> · <a href="https://github.com/allgrit/agility-rush-android/releases/latest">Release notes</a></p>
 
 <p align="center">
-  <img src="images/01-hurdle.jpg" width="31%" alt="Хлоя прыгает через барьер под северным сиянием">
-  <img src="images/02-ring.jpg" width="31%" alt="Заход на кольцо в горах">
-  <img src="images/04-seesaw.jpg" width="31%" alt="Замедление у оси качелей">
+  <img src="images/01-hurdle.jpg" width="31%" alt="Chloe clearing a hurdle under the northern lights">
+  <img src="images/02-ring.jpg" width="31%" alt="Jumping through a tire in the mountains">
+  <img src="images/04-seesaw.jpg" width="31%" alt="Slowing down on the seesaw">
 </p>
 
-На первой развилке решайте на ходу. Барьер проще, а за точный прыжок в кольцо дают вдвое больше очков. Ведите Хлою по цепочке жетонов и дождитесь жёлтой стрелки. Пять чистых проходов подряд на севере зажгут сияние над фьордом.
+Chloe is sprinting towards a fork. Do you take the hurdle or aim for the centre of the tire for double points? Follow the trail of paw tokens and watch for the yellow arrow. Clear five obstacles in a row on the northern course to light up the sky over the fjord.
 
-## Первый забег
+## Your first run
 
-- **Влево или вправо** — смените дорожку. При знаке ×2 проведите пальцем дальше, чтобы пересечь две дорожки.
-- **Касание или свайп вверх** — прыгните через барьер или в кольцо.
-- **Свайп вниз** — пригнитесь перед тоннелем или притормозите на качелях.
+- **Swipe left or right** to change lanes. A longer swipe crosses two lanes when the arrow shows ×2.
+- **Tap or swipe up** to jump over a hurdle or through a tire.
+- **Swipe down** to duck into a tunnel, touch the yellow zone on the A-frame or slow down at the centre of the seesaw.
 
-В «Школе» можно разучить каждый снаряд отдельно. В «Заезде дня» пройдите 15 снарядов с минимумом штрафов и обгоните свою лучшую попытку. Под кнопкой «?» есть «Показать забег» с подсказками во время движения.
+Practise each obstacle in **Agility School**. In the **Daily Run**, try to clear 15 obstacles with the fewest faults and beat your best time. Tap **?** for a demonstration.
 
 <p align="center">
-  <img src="images/03-chloe.png" width="29%" alt="Выбор собаки в команде">
-  <img src="images/05-dogwalk.jpg" width="31%" alt="Сход с бума">
-  <img src="images/07-weave.jpg" width="31%" alt="Слалом в заснеженной деревне">
+  <img src="images/03-chloe.jpg" width="31%" alt="Chloe and the flag button in the main menu">
+  <img src="images/05-dogwalk.jpg" width="31%" alt="Coming down the dog walk">
+  <img src="images/07-weave.jpg" width="31%" alt="Weaving through poles in a snowy village">
 </p>
 
-## Установка
+## Languages
 
-Нужны Android 8.0 или новее, современный Android System WebView и поддержка WebGL 2. Скачайте [Agility-Rush.apk](https://github.com/allgrit/agility-rush-android/releases/latest/download/Agility-Rush.apk) на телефон, откройте файл и выберите «Установить». Для обновления установите новый APK поверх игры. При удалении приложения стираются и сохранения.
+Tap the flag in the main menu to choose English, Russian, Simplified Chinese, Japanese or Spanish. The game remembers your choice on this device.
 
-Игра работает без интернета, рекламы и регистрации. [Данные и сохранения](data-ru.txt) · [Контрольная сумма APK](https://github.com/allgrit/agility-rush-android/releases/latest/download/SHA256SUMS.txt)
+## Installation
 
-Идентификатор приложения — `ru.allgrit.agilityrush.game`. Отпечаток сертификата SHA-256 — `bcd9019890987f6e30e15dd575b8233fa80b15c3fef1f507928becce5814a731`.
+You need Android 8.0 or later, an up-to-date Android System WebView and WebGL 2 support. Download [Agility-Rush.apk](https://github.com/allgrit/agility-rush-android/releases/latest/download/Agility-Rush.apk) on your phone, open it and tap **Install**. To keep your progress, install updates over the existing app. Uninstalling the game deletes its saves.
+
+The app runs offline without ads or registration. Read about [privacy and local saves](data-en.txt) or download the [SHA-256 checksum](https://github.com/allgrit/agility-rush-android/releases/latest/download/SHA256SUMS.txt).
+
+Package ID `ru.allgrit.agilityrush.game`  
+Signing certificate SHA-256 `bcd9019890987f6e30e15dd575b8233fa80b15c3fef1f507928becce5814a731`

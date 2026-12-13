@@ -1,0 +1,16 @@
+Agility Rush for Android
+Privacy and local saves
+
+Agility Rush runs offline. The app has no account system, advertising or third-party analytics. It does not send player data to a server or share it with third parties.
+
+What the app stores on your device
+
+The game saves records, experience, tokens, training and run results, unlocked dogs and bandanas. It also remembers your language, sound and hint settings, selected dog and starting location.
+
+The Daily Run uses the date on your device to pick a course. The game saves the date, time taken, faults, dog and movements from your best attempt to show a ghost on the next run. A new best result or the first finish on a new day replaces the previous recording.
+
+Short replays of individual obstacles stay in memory until the next run or exercise. They are not part of the permanent save.
+
+How to remove your data
+
+Open the app settings for Agility Rush on Android and clear the app's storage. This deletes all progress and preferences. Uninstalling the app also removes its saves. There is no cloud backup or cross-device sync.
